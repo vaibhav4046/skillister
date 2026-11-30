@@ -1,25 +1,25 @@
 {
-  "generated": "2026-11-29T14:50:21.657Z",
+  "generated": "2026-11-30T17:55:30.330Z",
   "note": "Verified candidates: each was checked via the git tree API and contains at least one SKILL.md. Presence here is not an endorsement.",
   "minStars": 200,
   "candidates": [
     {
       "repo": "Leonxlnx/taste-skill",
-      "stars": 122891,
+      "stars": 123515,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": true,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pa",
       "flags": []
     },
     {
       "repo": "tt-a1i/archify",
-      "stars": 101367,
+      "stars": 101725,
       "skills": 6,
       "license": "Apache-2.0",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosi",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
@@ -27,11 +27,11 @@
     },
     {
       "repo": "OpenMontageInc/OpenMontage",
-      "stars": 84224,
+      "stars": 84531,
       "skills": 141,
       "license": "AGPL-3.0",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and pr",
       "flags": [
         "**AGPL-3.0** - copyleft, registry only",
@@ -40,11 +40,11 @@
     },
     {
       "repo": "cloudflare/security-audit-skill",
-      "stars": 79885,
+      "stars": 80482,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
@@ -52,21 +52,21 @@
     },
     {
       "repo": "wshobson/agents",
-      "stars": 43045,
+      "stars": 43083,
       "skills": 185,
       "license": "MIT",
       "hasMarketplace": true,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and",
       "flags": []
     },
     {
       "repo": "op7418/guizang-ppt-skill",
-      "stars": 30595,
+      "stars": 30664,
       "skills": 1,
       "license": "AGPL-3.0",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social cov",
       "flags": [
         "**AGPL-3.0** - copyleft, registry only",
@@ -75,45 +75,45 @@
     },
     {
       "repo": "wheresryan22/anatomy",
-      "stars": 29724,
+      "stars": 29886,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Ge",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
       ]
     },
     {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "stars": 29794,
+      "skills": 85,
+      "license": "MIT",
+      "hasMarketplace": true,
+      "updated": "2026-11-30",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-repo",
+      "flags": []
+    },
+    {
       "repo": "NVIDIA/SkillSpector",
-      "stars": 28151,
+      "stars": 28303,
       "skills": 34,
       "license": "Apache-2.0",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
       ]
     },
     {
-      "repo": "elementalsouls/Claude-BugHunter",
-      "stars": 28026,
-      "skills": 85,
-      "license": "MIT",
-      "hasMarketplace": true,
-      "updated": "2026-11-29",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-repo",
-      "flags": []
-    },
-    {
       "repo": "op7418/Humanizer-zh",
-      "stars": 24015,
+      "stars": 24092,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
@@ -121,21 +121,21 @@
     },
     {
       "repo": "patch-gg/pixelfx",
-      "stars": 9863,
+      "stars": 10184,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": true,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
       "flags": []
     },
     {
       "repo": "tradermonty/claude-trading-skills",
-      "stars": 8937,
+      "stars": 9195,
       "skills": 94,
       "license": "MIT",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
@@ -143,21 +143,21 @@
     },
     {
       "repo": "danyuchn/asd-ste100-skill",
-      "stars": 6991,
+      "stars": 7023,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": true,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing En",
       "flags": []
     },
     {
       "repo": "zarazhangrui/codebase-to-course",
-      "stars": 5832,
+      "stars": 5835,
       "skills": 1,
       "license": "NONE",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe",
       "flags": [
         "**no licence** - all rights reserved, registry only, never vendor",
@@ -166,11 +166,11 @@
     },
     {
       "repo": "elvarofficial/teardown",
-      "stars": 4399,
+      "stars": 4483,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "A Claude Code skill that turns any machine into a 3D simulator you can take apart",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
@@ -178,11 +178,11 @@
     },
     {
       "repo": "glitternetwork/pinme",
-      "stars": 3766,
+      "stars": 3764,
       "skills": 7,
       "license": "MIT",
       "hasMarketplace": false,
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "description": "Deploy Your Frontend in a Single Command. Claude Code Skills supported.",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
@@ -190,21 +190,21 @@
     },
     {
       "repo": "chaseai-yt/claudex-loop",
-      "stars": 3635,
+      "stars": 3644,
       "skills": 6,
       "license": "NOASSERTION",
       "hasMarketplace": true,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "Claude Code skill: four-phase plan hardening (recon, interrogate, Codex adversarial review, cross-model build & inspecti",
       "flags": []
     },
     {
       "repo": "aiwithremy/claude-skills-llm-council",
-      "stars": 3323,
+      "stars": 3340,
       "skills": 1,
       "license": "NONE",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "LLM Council — a Claude Code skill that runs your decisions through 5 AI advisors with peer review",
       "flags": [
         "**no licence** - all rights reserved, registry only, never vendor",
@@ -213,47 +213,47 @@
     },
     {
       "repo": "Agentchengfeng/chengfeng-videocut-skills",
-      "stars": 3289,
+      "stars": 3288,
       "skills": 8,
       "license": "Apache-2.0",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "用 Claude Code Skills 做的视频剪辑 Agent",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
       ]
     },
     {
-      "repo": "dominikmartn/nothing-design-skill",
-      "stars": 2907,
-      "skills": 1,
-      "license": "MIT",
-      "hasMarketplace": false,
-      "updated": "2026-11-29",
-      "description": "A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial.",
-      "flags": [
-        "no marketplace.json - needs the local-wrapper install path"
-      ]
-    },
-    {
       "repo": "NiazMorshed2007/reanimate",
-      "stars": 2784,
+      "stars": 2935,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
       ]
     },
     {
-      "repo": "threerocks/hand-drawn-styles",
-      "stars": 2757,
+      "repo": "dominikmartn/nothing-design-skill",
+      "stars": 2909,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
+      "description": "A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial.",
+      "flags": [
+        "no marketplace.json - needs the local-wrapper install path"
+      ]
+    },
+    {
+      "repo": "threerocks/hand-drawn-styles",
+      "stars": 2761,
+      "skills": 1,
+      "license": "MIT",
+      "hasMarketplace": false,
+      "updated": "2026-11-30",
       "description": "Claude Code skill：把内容套进内置手绘画风配方,产出可直接复制的生图提示词。内置儿童涂色/极简线条/蜡笔童涂/吉卜力/小豆人涂鸦 5 种已验证画风。",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
@@ -261,11 +261,11 @@
     },
     {
       "repo": "yctimlin/mcp_excalidraw",
-      "stars": 2698,
+      "stars": 2704,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via A",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
@@ -273,11 +273,11 @@
     },
     {
       "repo": "P4nda0s/reverse-skills",
-      "stars": 2378,
+      "stars": 2379,
       "skills": 7,
       "license": "NONE",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "Reverse engineering skills for Claude Code | 逆向工程 Claude Code Skills 插件",
       "flags": [
         "**no licence** - all rights reserved, registry only, never vendor",
@@ -286,23 +286,33 @@
     },
     {
       "repo": "DreambigOu/ELI5",
-      "stars": 2211,
+      "stars": 2222,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "ELI5 — A Claude Code skill that explains anything to anyone: kids, managers, engineers, parents. Adapts tone, vocabulary",
       "flags": [
         "no marketplace.json - needs the local-wrapper install path"
       ]
     },
     {
+      "repo": "EricJujianZou/rederive",
+      "stars": 1901,
+      "skills": 1,
+      "license": "MIT",
+      "hasMarketplace": true,
+      "updated": "2026-11-30",
+      "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would",
+      "flags": []
+    },
+    {
       "repo": "NeoLabHQ/context-engineering-kit",
-      "stars": 1864,
+      "stars": 1865,
       "skills": 204,
       "license": "GPL-3.0",
       "hasMarketplace": true,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravit",
       "flags": [
         "**204 skills** - check it is curation, not a dump",
@@ -310,32 +320,22 @@
       ]
     },
     {
-      "repo": "EricJujianZou/rederive",
-      "stars": 1863,
-      "skills": 1,
-      "license": "MIT",
-      "hasMarketplace": true,
-      "updated": "2026-11-29",
-      "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would",
-      "flags": []
-    },
-    {
       "repo": "Jakeschincariol/arena-skill",
-      "stars": 1645,
+      "stars": 1657,
       "skills": 1,
       "license": "MIT",
       "hasMarketplace": true,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "When Claude keeps giving you bad answers, make 100 versions of it fight to the death. Same task, 100 different strategie",
       "flags": []
     },
     {
       "repo": "zsyggg/paper-craft-skills",
-      "stars": 1569,
+      "stars": 1577,
       "skills": 3,
       "license": "NONE",
       "hasMarketplace": false,
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "description": "Claude Code skills for academic papers: deep analysis, comics, summaries | 论文工艺：深度解读、漫画生成、速览总结",
       "flags": [
         "**no licence** - all rights reserved, registry only, never vendor",
@@ -343,22 +343,22 @@
       ]
     },
     {
-      "repo": "daymade/claude-code-skills",
-      "stars": 1553,
-      "skills": 124,
-      "license": "MIT",
+      "repo": "artemnovitckii/claude-animation-skills",
+      "stars": 1558,
+      "skills": 11,
+      "license": "NOASSERTION",
       "hasMarketplace": true,
-      "updated": "2026-11-29",
-      "description": "Professional Claude Code skills marketplace featuring production-ready skills for enhanced development workflows.",
+      "updated": "2026-11-30",
+      "description": "Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon",
       "flags": []
     },
     {
       "repo": "mhattingpete/claude-skills-marketplace",
-      "stars": 697,
+      "stars": 698,
       "skills": 18,
       "license": "Apache-2.0",
       "hasMarketplace": true,
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review",
       "flags": []
     }
