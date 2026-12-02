@@ -68,6 +68,18 @@ $ skillister compare security audit
 
 Run `skillister find --naive <query>` against your own machine and judge it yourself.
 
+## How it fits together
+
+```mermaid
+flowchart LR
+  packs["Skill packs on your machine<br/>every agent CLI you use"] --> index["skillister index<br/>one built index"]
+  index --> find["skillister find <query><br/>coverage + specificity ranking"]
+  index --> route["skillister route <prompt><br/>task shape to exact skill names"]
+  index --> install["skillister install <pack><br/>upstream install path"]
+  find --> agent["Your agent<br/>runs the right skill"]
+  route --> agent
+```
+
 ## We do not host other people's skills
 
 Skillister links to upstream packs. It does not copy them.
