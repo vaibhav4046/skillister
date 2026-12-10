@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-09T19:47:18.127Z",
+  "generated": "2026-12-10T21:43:38.277Z",
   "packs": [
     {
       "id": "wshobson-agents",
       "repo": "wshobson/agents",
       "license": "MIT",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-      "forks": 4596,
+      "forks": 4599,
       "issues": 13,
       "pushedAt": "2026-12-08T16:59:10Z",
-      "stars": 43383,
+      "stars": 43425,
       "score": 100,
       "verdict": "excellent",
       "skills": 185,
@@ -23,7 +23,7 @@
         "avgBytes": 5420,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 1
+        "staleDays": 2
       },
       "issueCount": 0
     },
@@ -32,10 +32,10 @@
       "repo": "patch-gg/pixelfx",
       "license": "MIT",
       "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-      "forks": 1498,
+      "forks": 1515,
       "issues": 25,
       "pushedAt": "2026-11-13T08:43:39Z",
-      "stars": 12048,
+      "stars": 12180,
       "score": 100,
       "verdict": "excellent",
       "skills": 1,
@@ -49,7 +49,7 @@
         "avgBytes": 12121,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 26
+        "staleDays": 27
       },
       "issueCount": 0
     },
@@ -75,7 +75,7 @@
         "avgBytes": 13075,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 88
+        "staleDays": 89
       },
       "issueCount": 0
     },
@@ -87,7 +87,7 @@
       "forks": 171,
       "issues": 4,
       "pushedAt": "2026-11-10T06:19:59Z",
-      "stars": 2931,
+      "stars": 2933,
       "score": 100,
       "verdict": "excellent",
       "skills": 1,
@@ -101,7 +101,7 @@
         "avgBytes": 9257,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 29
+        "staleDays": 30
       },
       "issueCount": 0
     },
@@ -110,10 +110,10 @@
       "repo": "yctimlin/mcp_excalidraw",
       "license": "MIT",
       "description": "MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.",
-      "forks": 311,
+      "forks": 312,
       "issues": 44,
       "pushedAt": "2026-11-28T16:29:01Z",
-      "stars": 2739,
+      "stars": 2742,
       "score": 100,
       "verdict": "excellent",
       "skills": 1,
@@ -127,7 +127,7 @@
         "avgBytes": 19144,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 11
+        "staleDays": 12
       },
       "issueCount": 0
     },
@@ -136,10 +136,10 @@
       "repo": "EricJujianZou/rederive",
       "license": "MIT",
       "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
-      "forks": 125,
+      "forks": 130,
       "issues": 5,
       "pushedAt": "2026-11-19T16:36:37Z",
-      "stars": 2408,
+      "stars": 2483,
       "score": 100,
       "verdict": "excellent",
       "skills": 1,
@@ -153,7 +153,33 @@
         "avgBytes": 10268,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 20
+        "staleDays": 21
+      },
+      "issueCount": 0
+    },
+    {
+      "id": "artemnovitckii-claude-animation-skills",
+      "repo": "artemnovitckii/claude-animation-skills",
+      "license": "MIT",
+      "description": "Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line art, 3D map route, exploded view, line graph.",
+      "forks": 367,
+      "issues": 4,
+      "pushedAt": "2026-12-06T06:23:11Z",
+      "stars": 2423,
+      "score": 100,
+      "verdict": "excellent",
+      "skills": 11,
+      "metrics": {
+        "total": 11,
+        "parseable": 1,
+        "described": 1,
+        "triggers": 1,
+        "naming": 1,
+        "unique": 1,
+        "avgBytes": 3697,
+        "lean": 1,
+        "licensed": 1,
+        "staleDays": 4
       },
       "issueCount": 0
     },
@@ -162,10 +188,10 @@
       "repo": "elementalsouls/Claude-BugHunter",
       "license": "MIT",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "forks": 3461,
-      "issues": 24,
-      "pushedAt": "2026-12-09T09:16:58Z",
-      "stars": 36980,
+      "forks": 3489,
+      "issues": 18,
+      "pushedAt": "2026-12-10T07:01:23Z",
+      "stars": 37340,
       "score": 95,
       "verdict": "excellent",
       "skills": 85,
@@ -188,10 +214,10 @@
       "repo": "chaseai-yt/claudex-loop",
       "license": "NOASSERTION",
       "description": "Claude Code skill: four-phase plan hardening (recon, interrogate, Codex adversarial review, cross-model build & inspection) — two AI models harden your plan before a line of code exists, then swap jobs to build it. Whoever built it never grades it.",
-      "forks": 425,
+      "forks": 426,
       "issues": 15,
       "pushedAt": "2026-12-08T20:27:32Z",
-      "stars": 3724,
+      "stars": 3727,
       "score": 95,
       "verdict": "excellent",
       "skills": 6,
@@ -205,7 +231,7 @@
         "avgBytes": 7097,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 0
+        "staleDays": 2
       },
       "issueCount": 0
     },
@@ -214,10 +240,10 @@
       "repo": "OpenMontageInc/OpenMontage",
       "license": "AGPL-3.0",
       "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-      "forks": 11867,
-      "issues": 383,
+      "forks": 11899,
+      "issues": 386,
       "pushedAt": "2026-12-09T19:13:57Z",
-      "stars": 86623,
+      "stars": 86856,
       "score": 91,
       "verdict": "excellent",
       "skills": 141,
@@ -231,7 +257,7 @@
         "avgBytes": 8543,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 0
+        "staleDays": 1
       },
       "issueCount": 55
     },
@@ -240,10 +266,10 @@
       "repo": "tt-a1i/archify",
       "license": "Apache-2.0",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "forks": 7394,
-      "issues": 391,
-      "pushedAt": "2026-12-09T15:34:55Z",
-      "stars": 106796,
+      "forks": 7434,
+      "issues": 390,
+      "pushedAt": "2026-12-10T01:53:08Z",
+      "stars": 107411,
       "score": 90,
       "verdict": "excellent",
       "skills": 6,
@@ -266,10 +292,10 @@
       "repo": "tradermonty/claude-trading-skills",
       "license": "MIT",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "forks": 1546,
-      "issues": 58,
-      "pushedAt": "2026-12-09T15:45:51Z",
-      "stars": 10392,
+      "forks": 1556,
+      "issues": 52,
+      "pushedAt": "2026-12-10T20:14:11Z",
+      "stars": 10526,
       "score": 90,
       "verdict": "excellent",
       "skills": 177,
@@ -280,7 +306,7 @@
         "triggers": 0.7288135593220338,
         "naming": 1,
         "unique": 0.4406779661016949,
-        "avgBytes": 10842,
+        "avgBytes": 10856,
         "lean": 1,
         "licensed": 1,
         "staleDays": 0
@@ -292,10 +318,10 @@
       "repo": "danyuchn/asd-ste100-skill",
       "license": "MIT",
       "description": "ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English.",
-      "forks": 422,
+      "forks": 425,
       "issues": 0,
       "pushedAt": "2026-12-04T03:25:16Z",
-      "stars": 7314,
+      "stars": 7347,
       "score": 90,
       "verdict": "excellent",
       "skills": 1,
@@ -309,7 +335,7 @@
         "avgBytes": 16572,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 5
+        "staleDays": 6
       },
       "issueCount": 1
     },
@@ -318,10 +344,10 @@
       "repo": "elvarofficial/teardown",
       "license": "MIT",
       "description": "A Claude Code skill that turns any machine into a 3D simulator you can take apart",
-      "forks": 720,
+      "forks": 725,
       "issues": 12,
       "pushedAt": "2026-11-25T11:39:22Z",
-      "stars": 4886,
+      "stars": 4970,
       "score": 90,
       "verdict": "excellent",
       "skills": 1,
@@ -335,7 +361,7 @@
         "avgBytes": 11672,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 14
+        "staleDays": 15
       },
       "issueCount": 1
     },
@@ -347,7 +373,7 @@
       "forks": 296,
       "issues": 2,
       "pushedAt": "2026-12-08T16:49:15Z",
-      "stars": 2786,
+      "stars": 2791,
       "score": 90,
       "verdict": "excellent",
       "skills": 1,
@@ -361,7 +387,7 @@
         "avgBytes": 3989,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 1
+        "staleDays": 2
       },
       "issueCount": 1
     },
@@ -370,10 +396,10 @@
       "repo": "Leonxlnx/taste-skill",
       "license": "MIT",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "forks": 8660,
-      "issues": 35,
+      "forks": 8688,
+      "issues": 36,
       "pushedAt": "2026-12-04T13:41:16Z",
-      "stars": 127554,
+      "stars": 127967,
       "score": 89,
       "verdict": "excellent",
       "skills": 1,
@@ -387,45 +413,19 @@
         "avgBytes": 30970,
         "lean": 0.72575,
         "licensed": 1,
-        "staleDays": 5
+        "staleDays": 6
       },
       "issueCount": 1
-    },
-    {
-      "id": "p4nda0s-reverse-skills",
-      "repo": "P4nda0s/reverse-skills",
-      "license": "NONE",
-      "description": "Reverse engineering skills for Claude Code | 逆向工程 Claude Code Skills 插件",
-      "forks": 310,
-      "issues": 1,
-      "pushedAt": "2026-05-06T12:46:29Z",
-      "stars": 2391,
-      "score": 89,
-      "verdict": "excellent",
-      "skills": 7,
-      "metrics": {
-        "total": 7,
-        "parseable": 1,
-        "described": 1,
-        "triggers": 0.5714285714285714,
-        "naming": 1,
-        "unique": 1,
-        "avgBytes": 7833,
-        "lean": 1,
-        "licensed": 0,
-        "staleDays": 217
-      },
-      "issueCount": 0
     },
     {
       "id": "wheresryan22-anatomy",
       "repo": "wheresryan22/anatomy",
       "license": "MIT",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "forks": 2661,
-      "issues": 74,
+      "forks": 2676,
+      "issues": 76,
       "pushedAt": "2026-10-18T20:20:24Z",
-      "stars": 30984,
+      "stars": 31104,
       "score": 88,
       "verdict": "excellent",
       "skills": 1,
@@ -439,7 +439,7 @@
         "avgBytes": 33589,
         "lean": 0.660275,
         "licensed": 1,
-        "staleDays": 51
+        "staleDays": 53
       },
       "issueCount": 1
     },
@@ -451,7 +451,7 @@
       "forks": 409,
       "issues": 21,
       "pushedAt": "2026-10-10T11:04:24Z",
-      "stars": 3312,
+      "stars": 3315,
       "score": 87,
       "verdict": "excellent",
       "skills": 8,
@@ -465,33 +465,7 @@
         "avgBytes": 9025,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 60
-      },
-      "issueCount": 0
-    },
-    {
-      "id": "cloudflare-security-audit-skill",
-      "repo": "cloudflare/security-audit-skill",
-      "license": "MIT",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "forks": 5726,
-      "issues": 151,
-      "pushedAt": "2026-09-14T19:29:02Z",
-      "stars": 83571,
-      "score": 85,
-      "verdict": "excellent",
-      "skills": 1,
-      "metrics": {
-        "total": 1,
-        "parseable": 1,
-        "described": 1,
-        "triggers": 0,
-        "naming": 1,
-        "unique": 1,
-        "avgBytes": 22026,
-        "lean": 0.94935,
-        "licensed": 1,
-        "staleDays": 86
+        "staleDays": 61
       },
       "issueCount": 0
     },
@@ -503,7 +477,7 @@
       "forks": 578,
       "issues": 15,
       "pushedAt": "2026-03-30T18:26:09Z",
-      "stars": 5875,
+      "stars": 5878,
       "score": 85,
       "verdict": "excellent",
       "skills": 1,
@@ -517,7 +491,7 @@
         "avgBytes": 17701,
         "lean": 1,
         "licensed": 0,
-        "staleDays": 254
+        "staleDays": 255
       },
       "issueCount": 1
     },
@@ -526,10 +500,10 @@
       "repo": "NiazMorshed2007/reanimate",
       "license": "MIT",
       "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
-      "forks": 359,
-      "issues": 13,
+      "forks": 371,
+      "issues": 14,
       "pushedAt": "2026-10-31T12:49:35Z",
-      "stars": 3656,
+      "stars": 3706,
       "score": 85,
       "verdict": "excellent",
       "skills": 1,
@@ -543,7 +517,7 @@
         "avgBytes": 10775,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 39
+        "staleDays": 40
       },
       "issueCount": 0
     },
@@ -552,10 +526,10 @@
       "repo": "aiwithremy/claude-skills-llm-council",
       "license": "NONE",
       "description": "LLM Council — a Claude Code skill that runs your decisions through 5 AI advisors with peer review",
-      "forks": 320,
+      "forks": 322,
       "issues": 5,
       "pushedAt": "2026-04-26T01:08:39Z",
-      "stars": 3534,
+      "stars": 3548,
       "score": 85,
       "verdict": "excellent",
       "skills": 1,
@@ -569,7 +543,7 @@
         "avgBytes": 15661,
         "lean": 1,
         "licensed": 0,
-        "staleDays": 227
+        "staleDays": 228
       },
       "issueCount": 1
     },
@@ -578,10 +552,10 @@
       "repo": "op7418/Humanizer-zh",
       "license": "MIT",
       "description": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
-      "forks": 1513,
+      "forks": 1517,
       "issues": 34,
       "pushedAt": "2026-09-23T02:24:28Z",
-      "stars": 24675,
+      "stars": 24750,
       "score": 75,
       "verdict": "solid",
       "skills": 1,
@@ -595,19 +569,45 @@
         "avgBytes": 20527,
         "lean": 0.986825,
         "licensed": 1,
-        "staleDays": 77
+        "staleDays": 78
       },
       "issueCount": 1
+    },
+    {
+      "id": "cloudflare-security-audit-skill",
+      "repo": "cloudflare/security-audit-skill",
+      "license": "MIT",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "forks": 5766,
+      "issues": 159,
+      "pushedAt": "2026-12-09T20:51:48Z",
+      "stars": 84177,
+      "score": 74,
+      "verdict": "solid",
+      "skills": 2,
+      "metrics": {
+        "total": 2,
+        "parseable": 1,
+        "described": 1,
+        "triggers": 0,
+        "naming": 0.5,
+        "unique": 0.5,
+        "avgBytes": 31422,
+        "lean": 0.71445,
+        "licensed": 1,
+        "staleDays": 1
+      },
+      "issueCount": 2
     },
     {
       "id": "op7418-guizang-ppt-skill",
       "repo": "op7418/guizang-ppt-skill",
       "license": "AGPL-3.0",
       "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
-      "forks": 2127,
-      "issues": 52,
+      "forks": 2129,
+      "issues": 53,
       "pushedAt": "2026-10-30T12:45:28Z",
-      "stars": 31139,
+      "stars": 31179,
       "score": 72,
       "verdict": "solid",
       "skills": 1,
@@ -621,7 +621,7 @@
         "avgBytes": 44097,
         "lean": 0.397575,
         "licensed": 1,
-        "staleDays": 40
+        "staleDays": 41
       },
       "issueCount": 1
     },
@@ -630,10 +630,10 @@
       "repo": "NVIDIA/SkillSpector",
       "license": "Apache-2.0",
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-      "forks": 2663,
-      "issues": 259,
-      "pushedAt": "2026-12-09T19:15:41Z",
-      "stars": 29289,
+      "forks": 2676,
+      "issues": 304,
+      "pushedAt": "2026-12-10T17:47:52Z",
+      "stars": 29398,
       "score": 60,
       "verdict": "usable, with gaps",
       "skills": 34,
