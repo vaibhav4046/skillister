@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-31T13:43:11.606Z",
+  "generated": "2027-01-01T14:15:25.232Z",
   "packs": [
     {
       "id": "addy-agent-skills",
       "repo": "addyosmani/agent-skills",
       "license": "MIT",
       "description": "Production-grade engineering skills for AI coding agents.",
-      "forks": 13298,
-      "issues": 135,
+      "forks": 13316,
+      "issues": 142,
       "pushedAt": "2026-12-30T03:30:23Z",
-      "stars": 127666,
+      "stars": 127784,
       "score": 100,
       "verdict": "excellent",
       "skills": 26,
@@ -23,7 +23,7 @@
         "avgBytes": 14136,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 1
+        "staleDays": 2
       },
       "issueCount": 0
     },
@@ -32,10 +32,10 @@
       "repo": "trailofbits/skills",
       "license": "CC-BY-SA-4.0",
       "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
-      "forks": 826,
+      "forks": 828,
       "issues": 200,
       "pushedAt": "2026-12-30T16:33:07Z",
-      "stars": 9244,
+      "stars": 9256,
       "score": 99,
       "verdict": "excellent",
       "skills": 100,
@@ -49,7 +49,7 @@
         "avgBytes": 11043,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 0
+        "staleDays": 1
       },
       "issueCount": 0
     },
@@ -58,10 +58,10 @@
       "repo": "phuryn/pm-skills",
       "license": "MIT",
       "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
-      "forks": 2913,
-      "issues": 55,
+      "forks": 2915,
+      "issues": 56,
       "pushedAt": "2026-11-08T23:10:04Z",
-      "stars": 29143,
+      "stars": 29161,
       "score": 99,
       "verdict": "excellent",
       "skills": 72,
@@ -75,7 +75,7 @@
         "avgBytes": 4375,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 52
+        "staleDays": 53
       },
       "issueCount": 0
     },
@@ -84,10 +84,10 @@
       "repo": "obra/superpowers",
       "license": "MIT",
       "description": "An agentic skills framework & software development methodology that works.",
-      "forks": 30689,
-      "issues": 256,
-      "pushedAt": "2026-12-31T01:49:58Z",
-      "stars": 346447,
+      "forks": 30741,
+      "issues": 257,
+      "pushedAt": "2027-01-01T00:50:39Z",
+      "stars": 346793,
       "score": 98,
       "verdict": "excellent",
       "skills": 15,
@@ -110,10 +110,10 @@
       "repo": "google/skills",
       "license": "Apache-2.0",
       "description": "Agent Skills for Google products and technologies",
-      "forks": 2325,
-      "issues": 62,
+      "forks": 2329,
+      "issues": 63,
       "pushedAt": "2026-12-31T00:07:53Z",
-      "stars": 28030,
+      "stars": 28056,
       "score": 98,
       "verdict": "excellent",
       "skills": 252,
@@ -127,7 +127,7 @@
         "avgBytes": 15325,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 0
+        "staleDays": 1
       },
       "issueCount": 7
     },
@@ -136,10 +136,10 @@
       "repo": "kepano/obsidian-skills",
       "license": "MIT",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "forks": 4185,
+      "forks": 4187,
       "issues": 12,
       "pushedAt": "2026-12-14T17:54:00Z",
-      "stars": 60344,
+      "stars": 60404,
       "score": 94,
       "verdict": "excellent",
       "skills": 7,
@@ -153,7 +153,7 @@
         "avgBytes": 7486,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 16
+        "staleDays": 17
       },
       "issueCount": 1
     },
@@ -162,10 +162,10 @@
       "repo": "calesthio/OpenMontage",
       "license": "AGPL-3.0",
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-      "forks": 12631,
-      "issues": 476,
+      "forks": 12662,
+      "issues": 484,
       "pushedAt": "2026-12-28T19:48:41Z",
-      "stars": 92203,
+      "stars": 92411,
       "score": 91,
       "verdict": "excellent",
       "skills": 141,
@@ -179,7 +179,7 @@
         "avgBytes": 8571,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 2
+        "staleDays": 3
       },
       "issueCount": 55
     },
@@ -188,10 +188,10 @@
       "repo": "blader/humanizer",
       "license": "MIT",
       "description": "Agent skill that removes signs of AI-generated writing from text",
-      "forks": 6869,
-      "issues": 2,
+      "forks": 6894,
+      "issues": 5,
       "pushedAt": "2026-12-30T14:41:50Z",
-      "stars": 86226,
+      "stars": 86439,
       "score": 90,
       "verdict": "excellent",
       "skills": 2,
@@ -205,7 +205,7 @@
         "avgBytes": 21724,
         "lean": 0.9569,
         "licensed": 1,
-        "staleDays": 0
+        "staleDays": 1
       },
       "issueCount": 2
     },
@@ -214,10 +214,10 @@
       "repo": "JuliusBrussee/caveman",
       "license": "Apache-2.0",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "forks": 7611,
-      "issues": 241,
+      "forks": 7628,
+      "issues": 246,
       "pushedAt": "2026-12-29T21:35:16Z",
-      "stars": 129698,
+      "stars": 129833,
       "score": 90,
       "verdict": "excellent",
       "skills": 28,
@@ -231,7 +231,7 @@
         "avgBytes": 3519,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 1
+        "staleDays": 2
       },
       "issueCount": 6
     },
@@ -240,10 +240,10 @@
       "repo": "github/awesome-copilot",
       "license": "MIT",
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "forks": 5689,
-      "issues": 196,
-      "pushedAt": "2026-12-31T05:11:59Z",
-      "stars": 42587,
+      "forks": 5696,
+      "issues": 214,
+      "pushedAt": "2026-12-31T20:42:46Z",
+      "stars": 42609,
       "score": 90,
       "verdict": "excellent",
       "skills": 506,
@@ -266,10 +266,10 @@
       "repo": "anthropics/skills",
       "license": "NONE",
       "description": "Public repository for Agent Skills",
-      "forks": 24967,
-      "issues": 1695,
+      "forks": 25001,
+      "issues": 1697,
       "pushedAt": "2026-12-22T19:50:01Z",
-      "stars": 213948,
+      "stars": 214193,
       "score": 88,
       "verdict": "excellent",
       "skills": 20,
@@ -283,7 +283,7 @@
         "avgBytes": 15492,
         "lean": 1,
         "licensed": 0,
-        "staleDays": 8
+        "staleDays": 9
       },
       "issueCount": 2
     },
@@ -292,10 +292,10 @@
       "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
       "license": "MIT",
       "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.",
-      "forks": 1540,
+      "forks": 1541,
       "issues": 63,
       "pushedAt": "2026-12-24T05:35:55Z",
-      "stars": 18600,
+      "stars": 18599,
       "score": 85,
       "verdict": "excellent",
       "skills": 30,
@@ -309,7 +309,7 @@
         "avgBytes": 4232,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 7
+        "staleDays": 8
       },
       "issueCount": 4
     },
@@ -318,10 +318,10 @@
       "repo": "KKKKhazix/khazix-skills",
       "license": "MIT",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "forks": 2565,
+      "forks": 2567,
       "issues": 33,
       "pushedAt": "2026-12-26T11:28:38Z",
-      "stars": 25003,
+      "stars": 25024,
       "score": 85,
       "verdict": "excellent",
       "skills": 7,
@@ -335,7 +335,7 @@
         "avgBytes": 11272,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 5
+        "staleDays": 6
       },
       "issueCount": 0
     },
@@ -344,10 +344,10 @@
       "repo": "mattpocock/skills",
       "license": "MIT",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "forks": 30703,
-      "issues": 247,
+      "forks": 30812,
+      "issues": 241,
       "pushedAt": "2026-12-28T16:13:44Z",
-      "stars": 363173,
+      "stars": 364217,
       "score": 84,
       "verdict": "solid",
       "skills": 39,
@@ -361,7 +361,7 @@
         "avgBytes": 4635,
         "lean": 1,
         "licensed": 1,
-        "staleDays": 2
+        "staleDays": 3
       },
       "issueCount": 10
     },
@@ -370,36 +370,36 @@
       "repo": "virgiliojr94/book-to-skill",
       "license": "MIT",
       "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
-      "forks": 4455,
-      "issues": 37,
-      "pushedAt": "2026-12-28T13:15:09Z",
-      "stars": 41404,
-      "score": 63,
-      "verdict": "usable, with gaps",
-      "skills": 2,
+      "forks": 4461,
+      "issues": 38,
+      "pushedAt": "2027-01-01T02:45:54Z",
+      "stars": 41462,
+      "score": 74,
+      "verdict": "solid",
+      "skills": 1,
       "metrics": {
-        "total": 2,
+        "total": 1,
         "parseable": 1,
-        "described": 0.5,
+        "described": 1,
         "triggers": 0,
         "naming": 0,
         "unique": 1,
-        "avgBytes": 15940,
-        "lean": 1,
+        "avgBytes": 31804,
+        "lean": 0.7049000000000001,
         "licensed": 1,
-        "staleDays": 3
+        "staleDays": 0
       },
-      "issueCount": 3
+      "issueCount": 1
     },
     {
       "id": "last30days",
       "repo": "mvanhorn/last30days-skill",
       "license": "MIT",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "forks": 7944,
-      "issues": 27,
-      "pushedAt": "2026-12-31T06:29:41Z",
-      "stars": 89118,
+      "forks": 7968,
+      "issues": 37,
+      "pushedAt": "2027-01-01T06:29:00Z",
+      "stars": 89271,
       "score": 59,
       "verdict": "usable, with gaps",
       "skills": 1,
